@@ -3,3 +3,37 @@
 @media(max-width:1020px){.layout{grid-template-columns:220px minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reader{grid-template-columns:1fr}.doclist{max-height:190px;grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:28px}.ring{width:124px;height:124px}}
 @media(max-width:720px){.layout{display:block}aside{position:fixed;top:0;left:0;bottom:0;width:260px;transform:translateX(-105%);transition:transform .2s;box-shadow:0 0 0 100vw #0000;overflow:auto}aside.open{transform:translateX(0);box-shadow:0 0 0 100vw #0005}#menuBtn{display:inline-block;border:0;background:transparent;color:var(--ink);font-size:1.5rem}header{padding:0 15px;height:56px}.topright span{display:none}main{padding:22px 15px 35px}.hero{padding:24px;grid-template-columns:1fr}.hero .ring{display:none}.grid,.grid.two{grid-template-columns:1fr}.grid.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.stats .card{padding:12px}.stats strong{font-size:1.35rem}.stats span{font-size:.7rem}.doclist{grid-template-columns:1fr}.card{padding:17px}.matchrow{grid-template-columns:1fr;gap:5px}.filter .field{min-width:125px}.question .row .btn{flex:1}.topright{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Text-first course reader */
+.reader{grid-template-columns:minmax(215px,255px) minmax(0,1fr)}
+.reader-toc{position:sticky;top:80px}
+.reader-toc .doclist{max-height:calc(100vh - 160px)}
+.reader-main,.reading-block{scroll-margin-top:82px}
+.reader-main h2{font-size:1.45rem}
+.reader-tools{display:grid;gap:9px;padding:12px 0;border-bottom:1px solid var(--line)}
+.reader-tools button{margin:0}
+.page-picker{min-width:90px;max-width:125px}
+.page-picker select{margin-top:3px}
+.page-nav{margin-bottom:12px}
+.reading-block{padding:22px 0;border-bottom:1px solid var(--line);min-width:0}
+.blockhead h3{margin:0;font-size:1.08rem}
+.source-meta{margin:6px 0 15px}
+.readbadge{font-size:.72rem;font-weight:650;display:inline-block;background:var(--soft);color:var(--accent);padding:4px 8px;border-radius:5px}
+.readbadge.caution{background:var(--warn);color:var(--ink)}
+.readbadge.verified{border:1px solid var(--line)}
+.ocrhint{font-size:.82rem;color:var(--muted);border-left:3px solid #cda254;padding-left:10px}
+.lessonText{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.02rem;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;padding:0;background:none;max-height:none!important}
+body.large .lessonText{font-size:1.21rem;line-height:1.78}
+.slidefigure{margin:12px 0 0;overflow:hidden;border:1px solid var(--line);background:white;border-radius:10px;display:flex;flex-direction:column}
+.slidefigure img{width:100%;height:auto;max-height:none;display:block;object-fit:contain}
+.slidefigure figcaption{padding:8px 12px;background:var(--paper);color:var(--muted);font-size:.75rem}
+.figure-section{padding:20px 0;border-bottom:1px solid var(--line)}
+.figuregrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.snippet{display:block;margin-top:7px;font-size:.83rem;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+mark{background:#ffdf80;color:#25343a;border-radius:2px}
+.search-results .doclist{max-height:365px}
+.page-end{padding-top:12px}
+.ocr-filter{padding:10px 0}
+.rawocr .readerText{white-space:pre-wrap;max-height:320px;overflow:auto;font-size:.87rem}
+@media(max-width:1050px){.reader{grid-template-columns:1fr}.reader-toc{position:static}.reader-toc .doclist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));max-height:230px}.reader-main .lessonText{font-size:1rem}.page-picker{flex:1;min-width:80px}}
+@media(max-width:600px){.reader .card{padding:15px}.reader-tools .btn{padding:9px 10px;font-size:.83rem}.reader-toc .doclist{grid-template-columns:1fr;max-height:185px}.page-nav .btn{padding:9px 9px;font-size:.82rem}.page-picker{max-width:95px}.reader-main h2{font-size:1.23rem}.lessonText{line-height:1.65}.reading-block{padding:18px 0}.blockhead{align-items:flex-start}.reader-tools .row{gap:6px}}

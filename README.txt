@@ -1,8 +1,22 @@
-KLİNİK BESLENME ÇALIŞMA ATÖLYESİ
-Kullanım: ZIP dosyasının tamamını ayrı bir klasöre çıkarın. index.html dosyasını Chrome, Edge, Firefox veya Safari ile açın. Ek kurumsal kaynak bağlantıları dışında internet gerekmez. PDF ve sayfalar klasörlerini silmeyin. Statik bir sunucuya veya GitHub Pages'e yüklemek için ZIP içindeki tüm dosyaları aynı klasör yapısı ile yükleyin. Bu paket doğrudan yayınlanmamıştır.
+KLİNİK BESLENME ÇALIŞMA ATÖLYESİ — V2 (OKUNABİLİR METİN)
 
-Ders belgeleri: 10 PDF ve Word soru havuzu, 123 özgün kaynak sayfası. Birleşik PDF içindekilerle 124 sayfadır. Tarama sayfaları özgün görselleriyle sunulur; OCR Türkiye Türkçesi tanıma modeli mevcut olmadığından yaklaşık İngilizce karakter tanımasıyla yapılmıştır, arama hataları olabilir. Kaynak görüntülerine başvurun. PDF içindeki özgün sayfalar veri kaybı olmaksızın eklenmiştir; Word belgesi PDF biçimine dönüştürülmüştür.
+KURULUM / KULLANIM
+1. ZIP dosyasının tamamını bir klasöre çıkarın.
+2. index.html dosyasını Chrome, Edge, Firefox veya Safari ile açın.
+3. Ders Metinleri bölümünden konuyu seçip metni okuyun; metin + görsel veya görsel moduna geçebilirsiniz.
+4. GitHub Pages veya kendi sunucunuzda çalıştırmak için bütün dosyaları klasör yapısı korunarak yükleyin. Paket doğrudan internette yayınlanmamıştır.
+İki PDF, sayfalar, slaytlar ve grafikler klasörlerini silmeyin. İnternet yalnızca kurumsal ek kaynaklara erişimde gerekir.
 
-75 özgün ders sorusu ve 56 yeni alıştırma, 60 tekrar kartı, 8 ek vaka. İki ek vaka yayımlanmış ADA makalelerinin Türkçe uyarlamasıdır; diğer altısı NIH kaynakları/kurumsal rehberlerden oluşturulmuş, kurgusal eğitim örnekleridir. Kaynaklar sayfasında linkler bulunur.
+VERİ KAYNAĞI
+354 sayfalık Klinik_Beslenme_Okunabilir_Metin.pdf, ders okuyucusundaki metinlerin temelidir. 123 kaynak sayfası, 329 büyütülmüş slayt, 41 tablo/grafik ve 75 özgün soru tek tek erişilebilir. Özgün birleşik PDF de korunur.
+• 680 otomatik kelime/ifade düzeltmesi; 32 slayt kaynak görseliyle doğrudan karşılaştırılarak yeniden yazıldı.
+• “Görselle karşılaştırıldı” etiketi, görselden yeniden okunmuş bölümü; “OCR · kontrol gerekli” etiketi kalan otomatik metni belirtir. OCR hataları tamamen giderilmiş değildir. Özellikle sayıları, birimleri, ok yönlerini, tabloları ve tıbbi terimleri özgün görselde kontrol edin.
+• Ders slaydının kendisindeki boy birimi ve TEH çarpımı tutarsızlıkları kaynak notuyla işaretlendi. Tıbbi veriler sessizce değiştirilmedi. Görsel karşılaştırması klinik kılavuz doğrulaması değildir.
+• Önceki PDF dosyasının OCR metni değiştirilmedi; düzeltmeler sitenin data.js veri dosyasındadır. Düzeltilmeden önceki otomatik metin ilgili slaytın altındaki açılır bölümde bulunur.
+• Soru havuzu okunabilir PDF'nin tek sütunlu düzenine göre aktarılmıştır. Sınav cevap anahtarları kaynak ders belgesindeki özgün cevaplar olarak korunur.
 
-İlerleme verileri tarayıcı yerel depolamasında kalır. Kaynaklar bölümünden JSON olarak dışa aktarabilirsiniz. Tarayıcı ayarları veya dosya konumunun değişmesi ilerlemeyi etkileyebilir. Soru havuzu cevapları özgün ders anahtarıdır, güncel klinik tavsiye değildir. Klinik doz veya kişisel diyet planlama amacıyla kullanmayın.
+ÇALIŞMA
+75 özgün soru + 56 alıştırma = 131 soru, 60 kart, 8 ek vaka (2 yayımlanmış vaka uyarlaması, 6 kurumsal kaynağa dayalı kurgusal egzersiz). Mevcut sınav işlevleri ve kurumsal bağlantılar korunmuştur. Eğitim amaçlıdır; kişiye yönelik klinik karar, doz veya diyet talimatı değildir.
+
+İLERLEME
+İlerleme yalnızca kendi tarayıcınızda yerel olarak saklanır. V1 ile aynı konumda veya aynı sunucu kökünde açıldığında önceki ilerleme genellikle korunur. Farklı konuma taşınacaksa V1'in Kaynaklar bölümünden ilerlemenizi JSON olarak indirin; V2 Kaynaklar bölümünde Önceki ilerlemeyi aktar düğmesiyle dosyayı seçin. Tema ve yazı boyutu ayarları da aktarılır. Hiçbir ilerleme verisi sunucuya gönderilmez.
