@@ -1,7 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const views=["setup","exam","results"];
-const KEY="bes303-diyabet-sinav-v1";
+const KEY="bes303-diyabet-sinav-v2";
 const byId=new Map(QUESTION_BANK.map(q=>[q.id,q]));
 const topics=[...new Set(QUESTION_BANK.map(q=>q.topic))];
 let state=null, result=null;
@@ -11,7 +11,7 @@ function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.flo
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){/* storage can be disabled */}}
 function read(){try{let s=JSON.parse(localStorage.getItem(KEY));if(!s||!Array.isArray(s.items)||!s.items.length||s.items.some(it=>!byId.has(it.id)||!Array.isArray(it.order)||it.order.length!==5))return null;return s;}catch(e){return null;}}
 function erase(){try{localStorage.removeItem(KEY);}catch(e){}}
-function pool(){return QUESTION_BANK.filter(q=>$("topic").value==="all"||q.topic===$("topic").value);}
+function pool(){const t=$("topic").value;return QUESTION_BANK.filter(q=>t==="all"||(t==="diabetes"&&q.topic!=="Çıkmış – diğer konular")||(t==="past"&&q.topic.startsWith("Çıkmış"))||q.topic===t);}
 function adjust(){
  const n=pool().length, mode=$("countMode").value;
  $("customField").hidden=mode!=="custom";$("rangeMin").hidden=$("rangeMax").hidden=mode!=="random";
@@ -24,7 +24,7 @@ function count(){
  const clamp=x=>Math.min(n,Math.max(1,Math.floor(x)));
  if(mode==="custom"){let x=val("custom");if(!Number.isInteger(x)||x<1){alert("Pozitif bir tam sayı girin.");return 0;}return clamp(x);}
  if(mode==="random"){let a=val("minCount"),b=val("maxCount");if(!Number.isInteger(a)||!Number.isInteger(b)||a<1||b<a){alert("Geçerli bir soru sayısı aralığı girin.");return 0;}a=clamp(a);b=clamp(b);return a+Math.floor(Math.random()*(b-a+1));}
- return clamp(Number(mode));
+ if(mode==="all")return n;return clamp(Number(mode));
 }
 function begin(list){state={items:shuffle(list).map(q=>({id:q.id,order:shuffle([0,1,2,3,4]),answer:null})),position:0,elapsed:0,started:Date.now()};save();show("exam");render();}
 function elapsed(){return state.elapsed+(state.started?Date.now()-state.started:0);}
@@ -55,7 +55,7 @@ function review(){const filter=$("filterReview").value;$("review").replaceChildr
  if((filter==="wrong"&&ok)||(filter==="correct"&&!ok))return;
  let card=el("article",undefined,"review");card.append(el("h3",(i+1)+". "+q.q));card.append(el("p",ok?"Doğru":it.answer===null?"Boş":"Yanlış","result-status "+(ok?"correct":"incorrect")));
  function opt(a){return a===null?"Cevap verilmedi":String.fromCharCode(65+it.order.indexOf(a))+". "+q.options[a];}
- card.append(el("p","Cevabınız: "+opt(it.answer)),el("p","Doğru cevap: "+opt(q.correct),"correct"),el("p",q.explanation),el("p","Kaynak slayt: Diyabet TBT "+q.source,"source"));$("review").append(card);
+ card.append(el("p","Cevabınız: "+opt(it.answer)),el("p","Doğru cevap: "+opt(q.correct),"correct"),el("p",q.explanation),el("p","Kaynak: "+q.source.replace(/^I:/,"Diyabet I, slayt ").replace(/^II:/,"Diyabet II, slayt ").replace(/^TBT:/,"Tıbbi beslenme tedavisi, slayt ").replace(/^CHO:/,"Karbonhidrat sayımı, slayt "),"source"));$("review").append(card);
  });if(!$("review").children.length)$("review").append(el("p","Bu filtreye uygun soru bulunmuyor.","muted"));}
 topics.forEach(t=>{let o=el("option",t+" ("+QUESTION_BANK.filter(q=>q.topic===t).length+" soru)");o.value=t;$("topic").append(o);});
 $("countMode").onchange=adjust;$("topic").onchange=adjust;adjust();

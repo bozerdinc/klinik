@@ -1498,5 +1498,1505 @@ const QUESTION_BANK = [
     ],
     "correct": 0,
     "explanation": "Keton pozitif hiperglisemi metabolik dekompansasyonla ilişkili olabilir; öncelik klinik değerlendirmedir."
+  },
+  {
+    "id": 101,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:2–5",
+    "q": "Tıbbi beslenme tedavisi sürecinde beslenme tanısından sonra hangi adım yer alır?",
+    "options": [
+      "Bireye özgü beslenme müdahalesi ve öz yönetim eğitimi",
+      "Beslenme öyküsünün tamamen kaldırılması",
+      "Laboratuvar sonuçlarının silinmesi",
+      "Hedeflerin değerlendirmeden belirlenmesi",
+      "Yalnızca ilaç reçetesinin değiştirilmesi"
+    ],
+    "correct": 0,
+    "explanation": "TBT değerlendirme, tanı, hedef, müdahale ve izlem basamaklarını içerir."
+  },
+  {
+    "id": 102,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:4",
+    "q": "Ders notuna göre diyabet eğitimi ne zaman başlatılmalıdır?",
+    "options": [
+      "Tanıdan hemen sonra",
+      "Yalnızca komplikasyon geliştiğinde",
+      "En az bir yıl sonra",
+      "Sadece insülin tedavisi başladığında",
+      "Ancak hastaneye yatış olduğunda"
+    ],
+    "correct": 0,
+    "explanation": "Eğitim tanı ile başlar ve süreçte sürdürülür."
+  },
+  {
+    "id": 103,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:7",
+    "q": "Prediyabette TBT'nin temel hedefi nedir?",
+    "options": [
+      "Diyabet ve kardiyovasküler hastalık riskini azaltmak",
+      "İnsülin salgısını tamamen durdurmak",
+      "Her hastada aynı glisemik değeri sağlamak",
+      "Besin çeşitliliğini azaltmak",
+      "Yalnızca açlık glukozunu değerlendirmek"
+    ],
+    "correct": 0,
+    "explanation": "Sağlıklı beslenme ve aktivite risk azaltma amaçlıdır."
+  },
+  {
+    "id": 104,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:9–12",
+    "q": "İleri yaş, çoklu komorbidite ve yüksek hipoglisemi riski bulunan bireyde glisemik hedeflerin belirlenmesinde hangi ilke önemlidir?",
+    "options": [
+      "Hedeflerin klinik duruma göre bireyselleştirilmesi",
+      "Her bireye en sıkı hedefin uygulanması",
+      "Hipoglisemi riskinin göz ardı edilmesi",
+      "Sadece yaşın dikkate alınması",
+      "Yalnızca öğün sayısına göre hedef belirlenmesi"
+    ],
+    "correct": 0,
+    "explanation": "Hipoglisemi ve eşlik eden hastalıklar hedefleri etkiler."
+  },
+  {
+    "id": 105,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:12,15",
+    "q": "Açlık glukozu hedefte olmasına rağmen HbA1c yüksek olan vaka için hangi ölçüm özellikle bilgi sağlar?",
+    "options": [
+      "Öğün sonrası plazma glukozu",
+      "Yalnız serum potasyumu",
+      "Yalnız açlık insülini",
+      "Serum bilirubini",
+      "Yalnız hemoglobin konsantrasyonu"
+    ],
+    "correct": 0,
+    "explanation": "Tokluk hiperglisemisi HbA1c yüksekliğine katkıda bulunabilir."
+  },
+  {
+    "id": 106,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:15",
+    "q": "TBT'de beslenme durumunun değerlendirilmesinde hangisi göz önünde bulundurulur?",
+    "options": [
+      "Besin tüketimi, metabolik durum, yaşam tarzı ve değişime hazır oluş",
+      "Sadece vücut ağırlığı",
+      "Yalnızca serum glukozu",
+      "Sadece yaş ve cinsiyet",
+      "Yalnızca besin tercihleri"
+    ],
+    "correct": 0,
+    "explanation": "Beslenme değerlendirmesi çok boyutludur."
+  },
+  {
+    "id": 107,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:19–21",
+    "q": "Tip 2 diyabette sağlıklı yaşam tarzı değişikliklerinin beklenen metabolik etkilerinden biri hangisidir?",
+    "options": [
+      "İnsülin duyarlılığında iyileşme",
+      "Beta hücrelerinin tümünün kaybı",
+      "Sürekli ketonemi",
+      "İnsülin direncinde zorunlu artış",
+      "Protein glikasyonunun artması"
+    ],
+    "correct": 0,
+    "explanation": "Dengeli beslenme ve fiziksel aktivite glisemiyi destekleyebilir."
+  },
+  {
+    "id": 108,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:25",
+    "q": "İki besin eşit miktarda karbonhidrat içerdiği halde glisemik yanıtları farklıysa hangi etken bunu açıklayabilir?",
+    "options": [
+      "Besin yapısı, nişasta yapısı ve işlenme biçimi",
+      "Yalnızca besin adı",
+      "Besin ambalajının rengi",
+      "Sadece proteinlerin amino asit dizisi",
+      "Yalnızca toplam enerji etiketi"
+    ],
+    "correct": 0,
+    "explanation": "Karbonhidratın fiziksel ve kimyasal yapısı sindirim hızını etkiler."
+  },
+  {
+    "id": 109,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:25–27",
+    "q": "Glisemik indeksin yanında glisemik yükün kullanılması neyi değerlendirmeye katar?",
+    "options": [
+      "Tüketilen porsiyondaki kullanılabilir karbonhidrat miktarını",
+      "Besinin yalnız yağ içeriğini",
+      "Besinin yalnız protein içeriğini",
+      "Öğünün sodyum miktarını",
+      "Besinin vitamin değerlerini"
+    ],
+    "correct": 0,
+    "explanation": "Glisemik yük indeks ile karbonhidrat miktarını birlikte değerlendirir."
+  },
+  {
+    "id": 110,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:29–30",
+    "q": "Eşit miktarda karbonhidrat sağlayan nişasta ve sükroz konusunda notlarda hangi ifade yer alır?",
+    "options": [
+      "Glisemik yanıtlar her zaman yalnızca şekerin adıyla belirlenmez",
+      "Sükroz karbonhidrat sayımına dahil edilmez",
+      "Nişasta glukoz oluşturmaz",
+      "Sükroz metabolik olarak enerji sağlamaz",
+      "Nişasta her durumda daha yüksek glisemi oluşturur"
+    ],
+    "correct": 0,
+    "explanation": "Toplam miktar ve besin bağlamı önemlidir."
+  },
+  {
+    "id": 111,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:30",
+    "q": "Öğüne sükroz içeren bir besin dahil edildiğinde karbonhidrat planlamasının temel mantığı nedir?",
+    "options": [
+      "Toplam karbonhidrat hesabında yer alması",
+      "Karbonhidrat hesabı dışında tutulması",
+      "Protein değişimi olarak sayılması",
+      "Yağ değişimi olarak sayılması",
+      "Yalnız sodyum hesabına dahil edilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Sükroz da toplam karbonhidratın bir parçasıdır."
+  },
+  {
+    "id": 112,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:31",
+    "q": "Emilen fruktozun başlıca metabolize edildiği organ hangisidir?",
+    "options": [
+      "Karaciğer",
+      "Dalak",
+      "Akciğer",
+      "Tiroid",
+      "Adrenal medulla"
+    ],
+    "correct": 0,
+    "explanation": "Fruktoz portal dolaşımla karaciğere taşınır."
+  },
+  {
+    "id": 113,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:32–33",
+    "q": "Yüksek miktarda eklenmiş fruktoz tüketiminin sınırsız önerilmemesinin gerekçelerinden biri hangisidir?",
+    "options": [
+      "Hepatik lipid metabolizması ve kan lipidleri üzerindeki olası olumsuz etkiler",
+      "Hiç enerji sağlamaması",
+      "Karaciğerde metabolize edilememesi",
+      "Serbest yağ asitlerini tamamen ortadan kaldırması",
+      "Lipit sentezinin her durumda durması"
+    ],
+    "correct": 0,
+    "explanation": "Fruktozun düşük erken glisemik yanıtı tek başına sınırsız kullanım gerekçesi değildir."
+  },
+  {
+    "id": 114,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:34",
+    "q": "Bağırsak mikroorganizmalarının fermente edebildiği diyet posasından hangi ürünler oluşabilir?",
+    "options": [
+      "Kısa zincirli yağ asitleri",
+      "Safra tuzlarının tamamı",
+      "Keton cisimlerinin tamamı",
+      "Esansiyel amino asitlerin tamamı",
+      "İnsülin"
+    ],
+    "correct": 0,
+    "explanation": "Posa fermentasyonu kısa zincirli yağ asitleri oluşturabilir."
+  },
+  {
+    "id": 115,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:35–36",
+    "q": "Çözünür posanın öğün sonrası kan glukozu üzerindeki olası etkisi nedir?",
+    "options": [
+      "Glisemik yükselişi yavaşlatabilmesi",
+      "Glukoz emilimini her durumda sıfırlaması",
+      "İnsülin salgısını tamamen durdurması",
+      "Ketonemiyi zorunlu olarak artırması",
+      "Glisemik yükselişi her zaman hızlandırması"
+    ],
+    "correct": 0,
+    "explanation": "Çözünür posa viskozite ve emilim süreçleriyle glisemik yanıtı etkileyebilir."
+  },
+  {
+    "id": 116,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:36",
+    "q": "Posanın kolesterol düşürücü etkisine katkı veren mekanizmalardan biri hangisidir?",
+    "options": [
+      "Safra asidi kaybının artması",
+      "Kolesterolün bağırsaktan daha fazla emilmesi",
+      "LDL sentezinin her zaman artması",
+      "Safra asidinin tamamen geri emilmesi",
+      "Pankreatik lipazın tamamen kaybolması"
+    ],
+    "correct": 0,
+    "explanation": "Safra asidi kaybı kolesterol metabolizmasını etkiler."
+  },
+  {
+    "id": 117,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:37",
+    "q": "Ders notunda yetişkinlerde posa için belirtilen günlük aralık hangisidir?",
+    "options": [
+      "25–35 g",
+      "5–10 g",
+      "10–15 g",
+      "15–20 g",
+      "50–70 g"
+    ],
+    "correct": 0,
+    "explanation": "Slayt 37'de 25–35 g/gün ve 14 g/1000 kkal belirtilmiştir."
+  },
+  {
+    "id": 118,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:37",
+    "q": "Ders notundaki 14 g/1000 kkal posa referansı ile bir eğitim örneğinde 2000 kkal için kaç gram bulunur?",
+    "options": [
+      "28 g",
+      "14 g",
+      "21 g",
+      "35 g",
+      "42 g"
+    ],
+    "correct": 0,
+    "explanation": "14 × 2 = 28 g."
+  },
+  {
+    "id": 119,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:42–43",
+    "q": "Protein alımının insülin sekresyonuna etkisini açıklayan mekanizma hangisidir?",
+    "options": [
+      "Amino asitlerin beta hücre etkisi ve inkretin yanıtı",
+      "Yalnızca böbrek filtrasyonu",
+      "Yalnızca keton atılımı",
+      "Pankreatik alfa hücrelerin tamamen yıkılması",
+      "Safra kesesi boşalmasının tamamen durması"
+    ],
+    "correct": 0,
+    "explanation": "Emilen amino asitler ve gastrointestinal hormonlar insülin sekresyonunu etkiler."
+  },
+  {
+    "id": 120,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:43",
+    "q": "Ağızdan alınan amino asitlerin eşdeğer intravenöz alıma göre farklı insülin yanıtı oluşturması ne ile ilişkilidir?",
+    "options": [
+      "Gastrointestinal inkretin salgısı",
+      "Renal glukoz eşik değerinin değişmesi",
+      "Eritrosit ömrünün kısalması",
+      "Aldoz redüktaz aktivitesinin yokluğu",
+      "Protein glikasyonunun tamamen durması"
+    ],
+    "correct": 0,
+    "explanation": "Oral besin alımı inkretin yanıtını uyarır."
+  },
+  {
+    "id": 121,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:44–46",
+    "q": "Diyabetli bireylerde protein gereksinimini değerlendirirken özellikle hangi klinik durum önemlidir?",
+    "options": [
+      "Böbrek fonksiyonu ve renal replasman tedavisi",
+      "Yalnız besinlerin rengi",
+      "Yalnızca cinsiyet",
+      "Yalnız öğün saati",
+      "Yalnızca HbA1c"
+    ],
+    "correct": 0,
+    "explanation": "Renal fonksiyon ve diyaliz protein gereksinimini etkiler."
+  },
+  {
+    "id": 122,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:47",
+    "q": "Protein içeriği yüksek tek başına bir besinin akut hipoglisemiyi hızla düzeltmede ilk seçenek olmamasının gerekçesi nedir?",
+    "options": [
+      "Glukozu yeterince hızlı yükseltmeyebilmesi",
+      "Proteinin hiç sindirilememesi",
+      "Amino asitlerin hiçbir hormonal etkisinin olmaması",
+      "Proteinin her zaman hiperglisemi oluşturması",
+      "Proteinin doğrudan glukoza eşdeğer olması"
+    ],
+    "correct": 0,
+    "explanation": "Protein insülin yanıtını artırabilir, ancak hızlı glukoz kaynağı değildir."
+  },
+  {
+    "id": 123,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:48–50",
+    "q": "Trans yağ asitleri açısından ders notunda olumsuz sayılan lipid profili hangisidir?",
+    "options": [
+      "LDL artışı ve HDL azalması",
+      "LDL azalması ve HDL artışı",
+      "Trigliseridin tamamen kaybolması",
+      "HDL ve LDL'nin her zaman azalması",
+      "Yalnızca C-peptit artışı"
+    ],
+    "correct": 0,
+    "explanation": "Trans yağ asitleri aterojenik lipid değişiklikleriyle ilişkilidir."
+  },
+  {
+    "id": 124,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:51–53",
+    "q": "Doymuş yağların doymamış yağlarla değiştirilmesi hangi metabolik sonuçla ilişkilendirilebilir?",
+    "options": [
+      "Lipid profilinde ve insülin duyarlılığında iyileşme",
+      "LDL'nin zorunlu olarak yükselmesi",
+      "İnsülin sekresyonunun tamamen kaybolması",
+      "Glukoz emiliminin durması",
+      "Ketoneminin zorunlu olarak oluşması"
+    ],
+    "correct": 0,
+    "explanation": "Yağ asidi türü metabolik yanıt açısından önemlidir."
+  },
+  {
+    "id": 125,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:55",
+    "q": "Omega-3 yağ asitleri üzerine slayt 55'te hipertrigliseridemik bireylerde bildirilen etki hangisidir?",
+    "options": [
+      "Plazma trigliseritlerinde azalma",
+      "Plazma trigliseritlerinde zorunlu artış",
+      "Hemoglobin sentezinin durması",
+      "C-peptidin tamamen kaybolması",
+      "Albüminürinin kesin olarak ortadan kalkması"
+    ],
+    "correct": 0,
+    "explanation": "Notta omega-3 ile trigliserit azalması bildirilmiştir; rutin takviye kararı değildir."
+  },
+  {
+    "id": 126,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:56",
+    "q": "EPA ve DHA hangi yağ asidi grubundandır?",
+    "options": [
+      "Omega-3 çoklu doymamış yağ asitleri",
+      "Omega-6 doymuş yağ asitleri",
+      "Trans tekli doymamış yağ asitleri",
+      "Kısa zincirli doymuş yağ asitleri",
+      "Kolesterol esterleri"
+    ],
+    "correct": 0,
+    "explanation": "EPA ve DHA uzun zincirli omega-3 yağ asitleridir."
+  },
+  {
+    "id": 127,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:60",
+    "q": "Diyabette azalmış antioksidan kapasite hangi süreçle ilişkilidir?",
+    "options": [
+      "Oksidatif stres ve endotel disfonksiyonu",
+      "İnsülinin tamamen etkisiz hale gelmesi",
+      "Glukozun emilememesi",
+      "Tüm LDL partiküllerinin kaybolması",
+      "Ketogenezin tamamen durması"
+    ],
+    "correct": 0,
+    "explanation": "Oksidatif stres damar komplikasyonlarıyla ilişkilidir."
+  },
+  {
+    "id": 128,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:62",
+    "q": "Magnezyum konusunda notta hangi çıkarım desteklenir?",
+    "options": [
+      "Düşük depolar kötü metabolik kontrolle ilişkilendirilebilir; rutin takviyenin yararı için kanıt yetersizdir",
+      "Her diyabetlide takviye kesin olarak glisemiyi düzeltir",
+      "Magnezyumun metabolizma ile ilişkisi yoktur",
+      "Magnezyum doğrudan insüline dönüşür",
+      "Yüksek magnezyum her zaman komplikasyonları önler"
+    ],
+    "correct": 0,
+    "explanation": "İlişki, takviyenin kesin etkinliği anlamına gelmez."
+  },
+  {
+    "id": 129,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:63–64",
+    "q": "Mikrobesin alımı yeterli olan diyabetlide ders notunun genel yaklaşımı hangisidir?",
+    "options": [
+      "Rutin suplementasyon yerine yeterli ve dengeli beslenme",
+      "Her mikrobesini yüksek dozda verme",
+      "Besin kaynaklarını tümüyle bırakma",
+      "Yalnızca krom takviyesi kullanma",
+      "Vitamin değerlendirmesini gereksiz görme"
+    ],
+    "correct": 0,
+    "explanation": "Alım yeterliyse rutin takviye gerekmez."
+  },
+  {
+    "id": 130,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:68",
+    "q": "Alkolün insülin kullananlarda gecikmiş hipoglisemiye katkı mekanizması hangisidir?",
+    "options": [
+      "Hepatik glukoz salınımının bozulması",
+      "Karaciğerden glukoz üretiminin sürekli artması",
+      "İnsülin reseptörlerinin kalıcı çoğalması",
+      "Glukozun bağırsaktan hiç emilmemesi",
+      "Glikojen depolarının her zaman artması"
+    ],
+    "correct": 0,
+    "explanation": "Alkol hepatik glukoz üretimini baskılayabilir."
+  },
+  {
+    "id": 131,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:71–72",
+    "q": "Sorbitol, mannitol ve ksilitol hangi tatlandırıcı grubundadır?",
+    "options": [
+      "Şeker alkolleri",
+      "İnkretin hormonları",
+      "Doymuş yağ asitleri",
+      "Monosakkaritler",
+      "Yüksek yoğunluklu proteinler"
+    ],
+    "correct": 0,
+    "explanation": "Bunlar polioller olarak da adlandırılan şeker alkolleridir."
+  },
+  {
+    "id": 132,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:72",
+    "q": "Aşağıdakilerden hangisi besleyici değeri olmayan yüksek yoğunluklu tatlandırıcıdır?",
+    "options": [
+      "Sukraloz",
+      "Maltitol",
+      "İzomalt",
+      "Mannitol",
+      "Sorbitol"
+    ],
+    "correct": 0,
+    "explanation": "Sukraloz yüksek yoğunluklu tatlandırıcı; diğerleri şeker alkolüdür."
+  },
+  {
+    "id": 133,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:74",
+    "q": "Ders notunda genel sodyum alımı için verilen referans üst sınır hangisidir?",
+    "options": [
+      "2300 mg/gün",
+      "5000 mg/gün",
+      "6000 mg/gün",
+      "7000 mg/gün",
+      "9000 mg/gün"
+    ],
+    "correct": 0,
+    "explanation": "Slayt 74'te 2300 mg/gün altı referans alınmıştır; bireysel hedefler değişebilir."
+  },
+  {
+    "id": 134,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:76–77",
+    "q": "Öğün düzeni oluştururken en uygun yaklaşım hangisidir?",
+    "options": [
+      "Beslenme alışkanlığı, tedavi ve glisemik yanıtı birlikte değerlendirmek",
+      "Her bireye değişmez öğün sayısı vermek",
+      "İlaç zamanını göz ardı etmek",
+      "Karbonhidrat kaynaklarını tümüyle çıkarmak",
+      "Sadece günlük enerjiye bakmak"
+    ],
+    "correct": 0,
+    "explanation": "Öğün planı bireyselleştirilir."
+  },
+  {
+    "id": 135,
+    "topic": "Tıbbi beslenme tedavisi",
+    "source": "TBT:77–78",
+    "q": "Tabak yönteminin diyabet eğitimindeki avantajı hangisidir?",
+    "options": [
+      "Besin gruplarını ve porsiyon dağılımını görsel olarak öğretmesi",
+      "İnsülin dozunu laboratuvar olmadan kesin hesaplaması",
+      "HbA1c düzeyini doğrudan ölçmesi",
+      "Sodyumu otomatik olarak ölçmesi",
+      "Her hastaya tek tip öğün zorunluluğu getirmesi"
+    ],
+    "correct": 0,
+    "explanation": "Tabak modeli pratik, görsel bir öğün planlama aracıdır."
+  },
+  {
+    "id": 136,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:6",
+    "q": "Karbonhidrat sayımı öncelikle nasıl tanımlanır?",
+    "options": [
+      "Öğünlerdeki karbonhidrat miktarını değerlendiren öğün planlama yöntemi",
+      "Yalnızca protein alımını hesaplama yöntemi",
+      "Yalnızca yağ asidi türünü belirleme yöntemi",
+      "Sodyum atılımını ölçme yöntemi",
+      "HbA1c ölçüm yöntemi"
+    ],
+    "correct": 0,
+    "explanation": "Karbonhidrat sayımı öğün planlamasında karbonhidrat miktarını esas alır."
+  },
+  {
+    "id": 137,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:7–8",
+    "q": "Başlangıç basamağının temel öğrenme hedefi hangisidir?",
+    "options": [
+      "Karbonhidrat içeren besinleri tanıma ve porsiyon miktarını hesaplama",
+      "Bağımsız insülin duyarlılık faktörüyle düzeltme yapma",
+      "Pompa bazal hızını değiştirme",
+      "İleri düzey doz titrasyonu",
+      "İnsülin tedavisini sonlandırma"
+    ],
+    "correct": 0,
+    "explanation": "Birinci basamak porsiyon ve karbonhidrat farkındalığıdır."
+  },
+  {
+    "id": 138,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:9–10",
+    "q": "Orta düzeyde başlangıç basamağına ek olarak ne değerlendirilir?",
+    "options": [
+      "Besin tüketimi, medikal tedavi ve aktivite ilişkisi",
+      "Yalnızca besinlerin protein kaynağı",
+      "Sadece boy uzunluğu",
+      "Yalnızca günlük su tüketimi",
+      "Sadece besin hazırlama süresi"
+    ],
+    "correct": 0,
+    "explanation": "İkinci basamak tedavi ve yaşam tarzının glisemik sonuçlarla ilişkisini kurar."
+  },
+  {
+    "id": 139,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:11–14",
+    "q": "İleri düzey karbonhidrat sayımı için hangi eğitim adayı grubu notta belirtilir?",
+    "options": [
+      "Çoklu insülin tedavisi veya insülin pompası kullanan bireyler",
+      "Yalnızca hazır karışım insülin kullanan bireyler",
+      "Sadece prediyabeti olan bireyler",
+      "Sadece diyetle izlenen bireyler",
+      "İnsülin kullanmayan tüm sağlıklı yetişkinler"
+    ],
+    "correct": 0,
+    "explanation": "İleri düzey esnek öğün-bolus eşleştirmesini konu alır."
+  },
+  {
+    "id": 140,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:12",
+    "q": "Başlangıç düzeyi karbonhidrat sayımı hangi gruplarda öğretilebilir?",
+    "options": [
+      "Tip 1, tip 2 ve gestasyonel diyabetli bireyler",
+      "Yalnızca insülin pompası kullanıcıları",
+      "Sadece tip 1 diyabetliler",
+      "Sadece tip 2 diyabetliler",
+      "Yalnızca gestasyonel diyabetliler"
+    ],
+    "correct": 0,
+    "explanation": "Başlangıç eğitimi geniş bir diyabetli birey grubunu kapsar."
+  },
+  {
+    "id": 141,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:15–17",
+    "q": "Karbonhidrat sayımının olası dezavantajlarından biri hangisidir?",
+    "options": [
+      "Besin kalitesi göz ardı edilirse dengesiz beslenme riski",
+      "Karbonhidrat içeren besinlerin saptanamaması",
+      "Öğün esnekliğinin her zaman ortadan kalkması",
+      "Glukoz ölçümünün fiziksel olarak olanaksızlaşması",
+      "Kayıt tutmanın yasak olması"
+    ],
+    "correct": 0,
+    "explanation": "Yöntem miktara odaklanırken besin kalitesi de korunmalıdır."
+  },
+  {
+    "id": 142,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:19–20",
+    "q": "Karbonhidratın öğünlere dağıtımını belirleyen önemli bileşen hangisidir?",
+    "options": [
+      "Medikal tedavi tipi, yaşam tarzı ve beslenme alışkanlıkları",
+      "Sadece günlük enerji",
+      "Yalnızca tek bir laboratuvar değeri",
+      "Sadece kişinin boyu",
+      "Yalnızca tatlandırıcı kullanımı"
+    ],
+    "correct": 0,
+    "explanation": "Öğün dağıtımı kişiye ve tedaviye göre planlanır."
+  },
+  {
+    "id": 143,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:22–23",
+    "q": "Karbonhidrat sayımı eğitiminin etkinliğini değerlendirmek için hangi kayıtlar birlikte kullanılabilir?",
+    "options": [
+      "Besin tüketimi, öğün zamanı, ilaç, aktivite ve glukoz",
+      "Yalnızca besin fiyatları",
+      "Sadece haftalık ağırlık",
+      "Yalnızca su tüketimi",
+      "Sadece öğün sayısı"
+    ],
+    "correct": 0,
+    "explanation": "Kayıtlar beslenme ile glisemik yanıtı ilişkilendirmelidir."
+  },
+  {
+    "id": 144,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:26",
+    "q": "Bazal insülin ile bolus insülin ayrımının doğru açıklaması hangisidir?",
+    "options": [
+      "Bazal arka plan insülin gereksinimi, bolus öğün ilişkili gereksinim içindir",
+      "Her ikisi sadece öğün sonrasında kullanılır",
+      "Bazal sadece öğünün karbonhidratını, bolus yalnız açlığı karşılar",
+      "Her ikisi oral ilaçtır",
+      "Bazal ve bolus arasında hiçbir işlev farkı yoktur"
+    ],
+    "correct": 0,
+    "explanation": "Fizyolojik insülin salınımının iki bileşenini taklit ederler."
+  },
+  {
+    "id": 145,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:29–31",
+    "q": "Karbonhidrat gram sayımı ve değişim sayımı arasındaki temel fark hangisidir?",
+    "options": [
+      "Gram sayımı doğrudan gramı, değişim sayımı standart karbonhidrat birimlerini kullanır",
+      "Gram sayımı yalnız yağları hesaplar",
+      "Değişim sayımı yalnız proteinleri hesaplar",
+      "İki yöntemde de porsiyon miktarı önemsizdir",
+      "Değişim sayımı HbA1c'yi ölçer"
+    ],
+    "correct": 0,
+    "explanation": "Gram ve değişim yöntemlerinin hesaplama birimleri farklıdır."
+  },
+  {
+    "id": 146,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:30",
+    "q": "Bir paketli besinin karbonhidrat gramını hesaplamak için ilk başvurulacak bilgi hangisidir?",
+    "options": [
+      "Besin etiketi ve tüketilen porsiyon miktarı",
+      "Ambalajın rengi",
+      "Besinin satış fiyatı",
+      "Son tüketim tarihinin yılı",
+      "Markanın logosu"
+    ],
+    "correct": 0,
+    "explanation": "Etiket bilgisi gerçek tüketilen miktara çevrilir."
+  },
+  {
+    "id": 147,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:31",
+    "q": "Bir karbonhidrat değişimi kaç gram karbonhidratı temsil eder?",
+    "options": [
+      "15 g",
+      "10 g",
+      "12 g",
+      "20 g",
+      "25 g"
+    ],
+    "correct": 0,
+    "explanation": "Ders notundaki bir CHO değişimi 15 gramdır."
+  },
+  {
+    "id": 148,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:31",
+    "q": "Bir eğitim örneğinde 4 karbonhidrat değişimi toplam kaç gram karbonhidrattır?",
+    "options": [
+      "60 g",
+      "45 g",
+      "50 g",
+      "75 g",
+      "90 g"
+    ],
+    "correct": 0,
+    "explanation": "4 × 15 = 60 g."
+  },
+  {
+    "id": 149,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:31",
+    "q": "75 g karbonhidrat içeren örnek öğün kaç değişimdir?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "75 / 15 = 5 değişim."
+  },
+  {
+    "id": 150,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:32",
+    "q": "Slayttaki değişim tablosunda 1 ince dilim ekmek hangi karbonhidrat miktarına örnek verilmiştir?",
+    "options": [
+      "15 g",
+      "5 g",
+      "10 g",
+      "30 g",
+      "45 g"
+    ],
+    "correct": 0,
+    "explanation": "Tabloda 1 ince dilim ekmek 1 değişim olarak verilmiştir."
+  },
+  {
+    "id": 151,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:32",
+    "q": "Tabloda 1 orta boy elma, 1 ince dilim ekmek ve 1 orta kepçe çorba ayrı ayrı bir değişim kabul edilirse toplam kaç g karbonhidrat eder?",
+    "options": [
+      "45 g",
+      "15 g",
+      "30 g",
+      "60 g",
+      "75 g"
+    ],
+    "correct": 0,
+    "explanation": "Üç değişim × 15 g = 45 g; gerçek ürün ve porsiyon içeriği farklı olabilir."
+  },
+  {
+    "id": 152,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:30",
+    "q": "Etiketinde 100 g ürün için 48 g karbonhidrat yazan bir besinin 50 g'lık porsiyonunda kaç g karbonhidrat vardır?",
+    "options": [
+      "24 g",
+      "12 g",
+      "18 g",
+      "36 g",
+      "48 g"
+    ],
+    "correct": 0,
+    "explanation": "48 × 50 / 100 = 24 g."
+  },
+  {
+    "id": 153,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:30",
+    "q": "Bir besin etiketinde porsiyon başına 22 g karbonhidrat belirtiliyor. 1,5 porsiyonun toplamı kaç gramdır?",
+    "options": [
+      "33 g",
+      "22 g",
+      "25 g",
+      "44 g",
+      "55 g"
+    ],
+    "correct": 0,
+    "explanation": "22 × 1,5 = 33 g."
+  },
+  {
+    "id": 154,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:31",
+    "q": "Bir öğünde toplam 90 g karbonhidrat varsa değişim sayısı kaçtır?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "correct": 0,
+    "explanation": "90 / 15 = 6."
+  },
+  {
+    "id": 155,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:28,33–34",
+    "q": "Ders notundaki matematiksel örnekte K/İ oranı g/Ü olarak neyi ifade eder?",
+    "options": [
+      "Bir ünite öğün insülininin karşılık geldiği karbonhidrat gramını",
+      "Bir gram karbonhidratın enerji değerini",
+      "Bir ünite insülinin azalttığı serum glukozunu",
+      "Bir değişimin protein gramını",
+      "Toplam günlük insülinin tamamını"
+    ],
+    "correct": 0,
+    "explanation": "Gram cinsinden oran CHO gramı / öğün insülini ünitesi olarak tanımlanır."
+  },
+  {
+    "id": 156,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:34",
+    "q": "Bir ders örneğinde 60 g karbonhidrat için kayıtlarda 5 Ü bolus görülüyorsa K/İ oranı nedir? Bu, gerçek tedavi önerisi değildir.",
+    "options": [
+      "12 g/Ü",
+      "5 g/Ü",
+      "10 g/Ü",
+      "15 g/Ü",
+      "20 g/Ü"
+    ],
+    "correct": 0,
+    "explanation": "60 / 5 = 12 g/Ü."
+  },
+  {
+    "id": 157,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:37",
+    "q": "Bir eğitim örneğinde 4 karbonhidrat değişimine 5 Ü insülin karşılık geliyorsa bir değişim başına matematiksel oran nedir?",
+    "options": [
+      "1,25 Ü/değişim",
+      "0,8 Ü/değişim",
+      "2 Ü/değişim",
+      "4 Ü/değişim",
+      "5 Ü/değişim"
+    ],
+    "correct": 0,
+    "explanation": "5 / 4 = 1,25 Ü/değişim."
+  },
+  {
+    "id": 158,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:35–38",
+    "q": "Aynı bireyin farklı öğünlerinde K/İ oranı neden ayrı değerlendirilebilir?",
+    "options": [
+      "Öğünlere göre insülin duyarlılığı ve glisemik yanıt farklılaşabildiğinden",
+      "Her besinin enerji değeri aynı olduğundan",
+      "Karbonhidrat değişimi gün içinde 15 g olmaktan çıktığından",
+      "Bazal ve bolus insülin tamamen aynı olduğundan",
+      "Öğün saatinin fizyolojik hiçbir etkisi olmadığından"
+    ],
+    "correct": 0,
+    "explanation": "Farklı öğünlerde oranlar farklı olabilir."
+  },
+  {
+    "id": 159,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:40",
+    "q": "K/İ oranının yeniden değerlendirilmesini gerektirebilen durum hangisidir?",
+    "options": [
+      "Yaşam tarzı, aktivite ve tedavide anlamlı değişiklik",
+      "Yalnız besinin marka değişikliği",
+      "Sadece tabak renginin değişmesi",
+      "Sadece tarif isminin değişmesi",
+      "Yalnız öğünün servis şekli"
+    ],
+    "correct": 0,
+    "explanation": "Fizyolojik ve tedavi değişiklikleri insülin duyarlılığını etkileyebilir."
+  },
+  {
+    "id": 160,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:41",
+    "q": "500 kuralında TİD kısaltması neyi ifade eder?",
+    "options": [
+      "Toplam günlük bazal ve bolus insülin miktarını",
+      "Yalnızca sabah bazal insülinini",
+      "Yalnızca öğle bolusunu",
+      "Günlük karbonhidrat değişim sayısını",
+      "Günlük protein miktarını"
+    ],
+    "correct": 0,
+    "explanation": "TİD toplam günlük insülin dozudur."
+  },
+  {
+    "id": 161,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:41–42",
+    "q": "500/TİD kuralına ilişkin ders örneğinde TİD=40 kabul edilirse matematiksel g/Ü oranı kaçtır?",
+    "options": [
+      "12,5",
+      "8",
+      "10",
+      "15",
+      "20"
+    ],
+    "correct": 0,
+    "explanation": "500 / 40 = 12,5; bu bir sınıf içi hesaplamadır, kişiye özgü tedavi belirlemez."
+  },
+  {
+    "id": 162,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:45",
+    "q": "İnsülin duyarlılık faktörü (İDF) hangi birimle ifade edilir?",
+    "options": [
+      "mg/dL/Ü",
+      "g/Ü",
+      "kkal/g",
+      "Ü/değişim",
+      "mg/kg/gün"
+    ],
+    "correct": 0,
+    "explanation": "İDF bir ünite insüline karşılık gelen tahmini glukoz düşüşünü ifade eder."
+  },
+  {
+    "id": 163,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:46–47",
+    "q": "1800/TİD kuralının salt aritmetik örneğinde TİD 36 ise İDF kaç mg/dL/Ü bulunur?",
+    "options": [
+      "50",
+      "30",
+      "40",
+      "60",
+      "72"
+    ],
+    "correct": 0,
+    "explanation": "1800 / 36 = 50; gerçek doz veya duyarlılık klinik değerlendirme gerektirir."
+  },
+  {
+    "id": 164,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:48",
+    "q": "Yağ ve protein içeriği yüksek öğünlerin glisemik yanıtı neden daha geç ortaya çıkabilir?",
+    "options": [
+      "Mide boşalması yavaşlayabileceğinden",
+      "Karbonhidratlar tamamen yok olduğundan",
+      "Hepatik metabolizma durduğundan",
+      "İnsülin tamamen emilemediğinden",
+      "Glukozun ölçümü fiziksel olarak imkânsız olduğundan"
+    ],
+    "correct": 0,
+    "explanation": "Öğün bileşimi glisemik yanıtın zamanlamasını etkiler."
+  },
+  {
+    "id": 165,
+    "topic": "Karbonhidrat sayımı",
+    "source": "CHO:4",
+    "q": "DCCT ile ilişkili ders notunda glisemik kontrolü destekleyen davranışlardan biri hangisidir?",
+    "options": [
+      "Öğün planı ve insülin yönetiminin uyumlu olması",
+      "Kayıt tutmaktan kaçınmak",
+      "Hipoglisemide aşırı besin alımını alışkanlık haline getirmek",
+      "Besin seçimini rastgele yapmak",
+      "İlaç ve öğün ilişkisini değerlendirmemek"
+    ],
+    "correct": 0,
+    "explanation": "Öğün planına uyum ve öz yönetim becerileri önemlidir."
+  },
+  {
+    "id": 166,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:22; II:80,86",
+    "q": "Hiperozmolar hiperglisemik durumda aşağıdaki bulgulardan hangisi tipik olarak beklenmez?",
+    "options": [
+      "Belirgin asetonüri",
+      "Poliüri",
+      "Plazma ozmolalitesinde artış",
+      "Belirgin hiperglisemi",
+      "Dehidratasyon"
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 22. sorudan uyarlanmıştır: HHD'de ağır ketoz tipik değildir."
+  },
+  {
+    "id": 167,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:23; II:74,78",
+    "q": "Diyabetik ketoasidoz tablosunda hangisi tipik laboratuvar bulgusu değildir?",
+    "options": [
+      "Hipoglisemi",
+      "Ketonemi",
+      "Elektrolit dengesizliği",
+      "Asidoz",
+      "Artmış ozmolalite"
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 23. sorunun anahtarı hipoglisemidir."
+  },
+  {
+    "id": 168,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:24; II:142–149",
+    "q": "İnsülin tedavisine ilişkin ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Tüm bifazik preparatlar aynı oranda hızlı ve bazal insülin içerir.",
+      "Bazal-bolus yaklaşımı tip 1 diyabette kullanılır.",
+      "Yoğun insülin tedavisinde hızlı etkili insülinler kullanılabilir.",
+      "İnsan insülini ve analoglarla immünolojik sorunlar daha nadirdir.",
+      "Yoğun insülin tedavisinde ağırlık izlemi önemlidir."
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 24 uyarlanmıştır: karışımların bileşimi preparata göre değişebilir."
+  },
+  {
+    "id": 169,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:26; II:161–162",
+    "q": "Glukoamilaz, sükraz ve maltaz enzimlerini inhibe ederek karbonhidrat sindirimini geciktiren ilaç hangisidir?",
+    "options": [
+      "Akarboz",
+      "Sülfonilüre",
+      "Biguanid",
+      "Glinid",
+      "DPP-4 inhibitörü"
+    ],
+    "correct": 0,
+    "explanation": "Akarboz alfa glukozidaz inhibitörüdür."
+  },
+  {
+    "id": 170,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:27; I:34",
+    "q": "C-peptit ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Son 2–3 aylık glisemik kontrolün temel göstergesidir.",
+      "Endojen insülinle birlikte salgılanır.",
+      "Beta hücre rezervinin değerlendirilmesine yardımcı olur.",
+      "Diyabet tipinin ayırımında kullanılabilir.",
+      "İnsülin sekresyonu hakkında bilgi verir."
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 27. soru düzeltilmiştir: fotoğrafta rezerv seçeneği işaretli olsa da C-peptit endojen insülin rezervini yansıtır."
+  },
+  {
+    "id": 171,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:28; II:73",
+    "q": "Aşağıdakilerden hangisi diyabetin akut metabolik komplikasyonlarından biri değildir?",
+    "options": [
+      "Miyokard infarktüsü",
+      "Laktik asidoz",
+      "Diyabetik ketoasidoz",
+      "Hipoglisemi",
+      "Hiperozmolar hiperglisemik durum"
+    ],
+    "correct": 0,
+    "explanation": "MI makrovasküler olaydır, akut metabolik komplikasyon sınıfında değildir."
+  },
+  {
+    "id": 172,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:29; CHO:11–14",
+    "q": "Karbonhidrat sayımının üçüncü basamağı için en uygun aday kimdir?",
+    "options": [
+      "Çoklu insülin tedavisi alan, uygun eğitim ve izleme sahip birey",
+      "Hazır karışım insülin kullanan tüm bireyler",
+      "Sadece oral antidiyabetik kullanan birey",
+      "İleri basamak eğitimi almamış rastgele birey",
+      "Yalnızca yeni tanı tip 2 diyabetli birey"
+    ],
+    "correct": 0,
+    "explanation": "İleri düzey çoklu insülin veya pompa tedavisiyle ilişkili esnek sayımı içerir."
+  },
+  {
+    "id": 173,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:30; I:46",
+    "q": "Down regülasyon kavramı hangi değişiklikle ilişkilidir?",
+    "options": [
+      "Hiperinsülinemi ve insülin reseptör sayısında azalma",
+      "Hipoinsülinemi ve insülin reseptör sayısında azalma",
+      "Hiperinsülinemi ve insülin reseptör sayısında artış",
+      "İnsülin reseptör sayısının artması",
+      "Yalnız glukagon reseptörlerinin azalması"
+    ],
+    "correct": 0,
+    "explanation": "Yüksek insülin düzeyinde reseptör sayısı azalabilir."
+  },
+  {
+    "id": 174,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:31; CHO:33–35",
+    "q": "Çıkmış sorudaki aritmetik örnekte oran 12 g/Ü, öğle için 4 Ü ve akşam için 5 Ü olarak verilmiştir. İki öğüne karşılık gelen teorik toplam karbonhidrat kaç gramdır?",
+    "options": [
+      "108 g",
+      "9 g",
+      "48 g",
+      "54 g",
+      "78 g"
+    ],
+    "correct": 0,
+    "explanation": "12 × (4+5) = 108 g; yalnızca sınav matematiğidir."
+  },
+  {
+    "id": 175,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:32; TBT:12,15; CHO:23",
+    "q": "Akşam açlık ve tokluk değerleri ile gece glukozu birlikte incelenirken tedaviyi değerlendirmek için başka hangi bilgiler önemlidir?",
+    "options": [
+      "Öğün içeriği, ilaç/insülin tipi ve zamanı, aktivite ve tekrarlanan ölçümler",
+      "Yalnız tek bir açlık değeri",
+      "Sadece vücut boyu",
+      "Yalnız beslenme saati",
+      "Sadece yaş"
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 32 güvenli ve tek anlamlı bir yorum sorusuna çevrilmiştir; tek gece ölçümü ile doz değişikliği belirlenemez."
+  },
+  {
+    "id": 176,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:33; TBT:42",
+    "q": "Ders notunda güçlü insülin salgılatıcı amino asitler arasında hangisi sayılmamıştır?",
+    "options": [
+      "İzolösin",
+      "Arjinin",
+      "Lizin",
+      "Lösin",
+      "Fenilalanin"
+    ],
+    "correct": 0,
+    "explanation": "Slaytta arjinin, lizin, lösin ve fenilalanin listelenmiştir."
+  },
+  {
+    "id": 177,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:34; TBT:63–68",
+    "q": "Diyabetin TBT'sine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+    "options": [
+      "Krom suplementasyonunun glukoz toleransını azalttığı kesin olarak gösterilmiştir.",
+      "Alkol, insülin veya sekretagog kullananlarda gecikmiş hipoglisemi oluşturabilir.",
+      "Yeterli beslenmede rutin mikrobesin takviyesi gerekmeyebilir.",
+      "Posa alımı değerlendirilmelidir.",
+      "Öğün planı bireyselleştirilmelidir."
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 34. soru uyarlanmıştır; kromun etkisi için kesinlik çıkarılamaz."
+  },
+  {
+    "id": 178,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:35,39; TBT:72",
+    "q": "Besleyici değeri olmayan tatlandırıcı hangisidir?",
+    "options": [
+      "Stevia",
+      "Sorbitol",
+      "İzomalt",
+      "Ksilitol",
+      "Hidrojenize nişasta hidrolizatları"
+    ],
+    "correct": 0,
+    "explanation": "35 ve 39 aynı sorudur; tek kez bankaya dahil edilmiştir."
+  },
+  {
+    "id": 179,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:36; TBT:25,29–36; CHO:6",
+    "q": "Karbonhidratlarla ilgili hangi ifade doğrudur?",
+    "options": [
+      "Öğünde alınan karbonhidrat miktarı ve insülin yanıtı öğün sonrası glisemiyi etkiler.",
+      "Fruktoz sınırsız kullanılabilir.",
+      "Posa insülin reseptörü sayısını kesin olarak azaltır.",
+      "Sükroz toplam karbonhidrat hesabına alınmaz.",
+      "Besinin yapısı glisemik yanıtı etkilemez."
+    ],
+    "correct": 0,
+    "explanation": "Fotoğraftaki fruktoz seçeneği işaretli olsa da ders notları yüksek fruktoz alımının olumsuz etkilerini belirtir."
+  },
+  {
+    "id": 180,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:37; TBT:42–47",
+    "q": "Proteinlere ilişkin hangi ifade yanlıştır?",
+    "options": [
+      "Protein tek başına akut hipogliseminin hızlı düzeltilmesinde tercih edilir.",
+      "Amino asitler insülin salgısını uyarabilir.",
+      "Diyabetik böbrek hastalığında protein planı renal fonksiyona göre değerlendirilir.",
+      "Renal replasman tedavisi protein gereksinimini etkiler.",
+      "Protein tüketimi beslenme değerlendirmesinin bir parçasıdır."
+    ],
+    "correct": 0,
+    "explanation": "Çıkmış 37. soru uyarlanmıştır; protein hızlı glukoz kaynağı değildir."
+  },
+  {
+    "id": 181,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:38; TBT:48–59",
+    "q": "Yağlar konusunda aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Diyabetli herkesin rutin EPA ve DHA takviyesi alması kesin olarak gereklidir.",
+      "Yağ asidi türleri metabolik açıdan önemlidir.",
+      "Trans yağlar aterojenik lipid profilini olumsuz etkileyebilir.",
+      "Doymuş yağların doymamış yağlarla değiştirilmesi yarar sağlayabilir.",
+      "Omega-3'lerin trigliserit üzerine etkileri araştırılmıştır."
+    ],
+    "correct": 0,
+    "explanation": "Rutin takviye gereksinimi genellenemez; 38. soru uyarlanmıştır."
+  },
+  {
+    "id": 182,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:3 (uyarlama)",
+    "q": "Sleeve gastrektominin temel anatomik etkisi nedir?",
+    "options": [
+      "Mide hacminin küçültülmesi",
+      "İnce bağırsağın tamamen çıkarılması",
+      "Mide ve duodenumun tamamen bypass edilmesi",
+      "Pankreasın çıkarılması",
+      "Safra kesesinin çıkarılması"
+    ],
+    "correct": 0,
+    "explanation": "Fotoğraftaki 3. sorunun anatomik bilgi hedefi korunmuştur."
+  },
+  {
+    "id": 183,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:7 (uyarlama)",
+    "q": "Midenin intrinsik faktör üretimindeki bozulma özellikle hangi vitaminin emilimini etkiler?",
+    "options": [
+      "B12 vitamini",
+      "B1 vitamini",
+      "B6 vitamini",
+      "C vitamini",
+      "K vitamini"
+    ],
+    "correct": 0,
+    "explanation": "İntrinsik faktör B12 emilimi için önemlidir."
+  },
+  {
+    "id": 184,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:9 (uyarlama)",
+    "q": "Dumping sendromunun temel fizyopatolojik özelliği hangisidir?",
+    "options": [
+      "Mide içeriğinin ince bağırsağa hızlı geçişi",
+      "Safra üretiminin tamamen durması",
+      "Kalın bağırsakta glukozun sentezlenmesi",
+      "Gastrik boşalmanın tamamen durması",
+      "Pankreasın anatomik kaybı"
+    ],
+    "correct": 0,
+    "explanation": "Bu soru dumping sendromunun mekanizmasını ölçer."
+  },
+  {
+    "id": 185,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:12 (uyarlama)",
+    "q": "Hipertansiyon ve beslenme ilişkisi değerlendirilirken hangi mineral doğrudan sodyum dengesi ve kan basıncı ile bağlantılıdır?",
+    "options": [
+      "Potasyum",
+      "Demir",
+      "Çinko",
+      "İyot",
+      "Selenyum"
+    ],
+    "correct": 0,
+    "explanation": "Potasyum sodyum dengesiyle ilişkili bir mineraldir; böbrek işlevi bireysel değerlendirmeyi gerektirir."
+  },
+  {
+    "id": 186,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:13 (uyarlama)",
+    "q": "DASH beslenme modelinin tipik bileşimi hangisidir?",
+    "options": [
+      "Sebze, meyve, tam tahıl ve düşük yağlı süt ürünlerinin yer alması",
+      "Yalnızca et ürünlerinin kullanılması",
+      "Tam tahılların ve sebzelerin tamamen dışlanması",
+      "Sadece şekerli içeceklerin kullanılması",
+      "Besin çeşitliliğinin kaldırılması"
+    ],
+    "correct": 0,
+    "explanation": "DASH modeli sebze, meyve ve tam tahıl gibi besinleri içerir."
+  },
+  {
+    "id": 187,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:15 (uyarlama)",
+    "q": "Çölyak hastalığında immün yanıtı tetikleyen besinsel bileşen hangisidir?",
+    "options": [
+      "Gluten",
+      "Laktoz",
+      "Sodyum",
+      "Sükroz",
+      "Kazein"
+    ],
+    "correct": 0,
+    "explanation": "Gluten buğday, arpa ve çavdardaki ilişkili proteinleri kapsar."
+  },
+  {
+    "id": 188,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:16 (uyarlama)",
+    "q": "Crohn hastalığında malnütrisyonun gelişimine katkıda bulunabilecek doğrudan mekanizma hangisidir?",
+    "options": [
+      "Besin emiliminin azalması ve inflamasyon",
+      "Besin emiliminin her zaman artması",
+      "Enerji gereksiniminin her zaman sıfırlanması",
+      "Sindirim sisteminin fizyolojik işlevinin tamamen normal olması",
+      "Tüm besin ögelerinin emiliminin zorunlu olarak artması"
+    ],
+    "correct": 0,
+    "explanation": "İnflamasyon, azalmış alım ve emilim sorunları malnütrisyona katkı sağlayabilir."
+  },
+  {
+    "id": 189,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:17 (uyarlama)",
+    "q": "Diyet posasının bağırsaklardaki etkilerinden biri hangisidir?",
+    "options": [
+      "Dışkı hacmi ve kıvamını etkileyebilmesi",
+      "Dışkıdaki suyun her durumda tamamen kaybolması",
+      "Bağırsak mikrobiyotasının ortadan kalkması",
+      "Bağırsak motilitesinin her durumda durması",
+      "Protein sindiriminin tamamen engellenmesi"
+    ],
+    "correct": 0,
+    "explanation": "Posanın türü ve miktarı dışkı özelliklerini etkiler."
+  },
+  {
+    "id": 190,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:18 (uyarlama)",
+    "q": "Kahve ve çayda bulunan, bazı bireylerde bağırsak hareketlerini etkileyebilen bileşen hangisidir?",
+    "options": [
+      "Kafein",
+      "Kazein",
+      "Gluten",
+      "Laktoz",
+      "Kolajen"
+    ],
+    "correct": 0,
+    "explanation": "Kafein gastrointestinal motiliteyi etkileyebilir."
+  },
+  {
+    "id": 191,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:40 (uyarlama)",
+    "q": "Bitkisel besinlerce zengin beslenme örüntülerinde kan basıncı ile ilişkili olabilecek özellik hangisidir?",
+    "options": [
+      "Potasyum ve posa alımının daha yüksek olabilmesi",
+      "Her zaman sıfır sodyum içermesi",
+      "Her zaman hiç yağ içermemesi",
+      "Diyet proteinlerinin tamamının ortadan kalkması",
+      "Besinlerden enerji alınamaması"
+    ],
+    "correct": 0,
+    "explanation": "Bitkisel besin örüntüsü posa ve potasyum açısından zengin olabilir."
+  },
+  {
+    "id": 192,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:1 (uyarlama)",
+    "q": "Yetişkinlerde ağırlık kaybıyla yağ hücrelerinde genellikle hangi değişiklik beklenir?",
+    "options": [
+      "Hücre hacminin azalması",
+      "Bütün yağ hücrelerinin ortadan kalkması",
+      "Yağ hücresi sayısının mutlaka yarıya inmesi",
+      "Hücrelerin eritrosite dönüşmesi",
+      "Yağ hücrelerinin kas lifine dönüşmesi"
+    ],
+    "correct": 0,
+    "explanation": "Ağırlık kaybının temel hücresel etkilerinden biri adiposit hacminin azalmasıdır."
+  },
+  {
+    "id": 193,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:2 (uyarlama)",
+    "q": "Orlistat hangi farmakolojik mekanizma ile etki gösterir?",
+    "options": [
+      "Gastrointestinal lipazları inhibe ederek",
+      "Merkezi sinir sisteminde serotonini doğrudan artırarak",
+      "Pankreatik insülin salgısını uyararak",
+      "İntestinal glukoz taşıyıcılarını aktive ederek",
+      "Gastrik asit salgısını tamamen durdurarak"
+    ],
+    "correct": 0,
+    "explanation": "İlaç mekanizması düzeltilmiştir; fotoğraftaki işaretli seçenek doğrudan anahtar kabul edilmemiştir."
+  },
+  {
+    "id": 194,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:4 (uyarlama)",
+    "q": "Ağız-boğaz sorunu olan bir hastada beslenme durumunu değerlendirirken öncelikle hangi işlev önemlidir?",
+    "options": [
+      "Çiğneme ve yutma toleransı",
+      "Yalnızca görme keskinliği",
+      "Yalnızca el kavrama gücü",
+      "Sadece göz rengi",
+      "Sadece ayak numarası"
+    ],
+    "correct": 0,
+    "explanation": "Besin kıvamı ve oral alım güvenliği yutma ve çiğneme işleviyle ilişkilidir."
+  },
+  {
+    "id": 195,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:5,8,11 (uyarlama)",
+    "q": "Diyareli bireyde tıbbi beslenme değerlendirmesinin önemli bir bileşeni hangisidir?",
+    "options": [
+      "Sıvı ve elektrolit kaybının değerlendirilmesi",
+      "Yalnızca LDL'nin ölçülmesi",
+      "Sadece bel çevresinin kaydedilmesi",
+      "Yalnızca tat tercihlerinin değerlendirilmesi",
+      "Sadece uyku saatlerinin kaydedilmesi"
+    ],
+    "correct": 0,
+    "explanation": "Diyare sıvı ve elektrolit kaybına yol açabilir; üç benzer çıkmış soru tek güvenli bilgi hedefinde birleştirilmiştir."
+  },
+  {
+    "id": 196,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:6 (uyarlama)",
+    "q": "Crohn hastalığında beslenme planının bireyselleştirilmesinde hangi unsur önemlidir?",
+    "options": [
+      "Hastalık aktivitesi, tutulan bağırsak bölgesi ve beslenme durumu",
+      "Bütün hastalara değişmez makro besin oranı verilmesi",
+      "Her hastada karbonhidratın tamamen kaldırılması",
+      "Yalnızca hastanın yaşı",
+      "Hastalık aktivitesinin dikkate alınmaması"
+    ],
+    "correct": 0,
+    "explanation": "Crohn hastalığında hastalık aktivitesi ve komplikasyonlar beslenme değerlendirmesini etkiler."
+  },
+  {
+    "id": 197,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:10,20 (uyarlama)",
+    "q": "Bağırsak hastalıklarında posa planı belirlenirken hangi yaklaşım önemlidir?",
+    "options": [
+      "Posa türünü, hastalık durumunu ve bireysel toleransı değerlendirmek",
+      "Her hastaya değişmez yüksek posa uygulamak",
+      "Her hastada posayı tamamen kaldırmak",
+      "Hastanın toleransını göz ardı etmek",
+      "Yalnızca posanın rengini değerlendirmek"
+    ],
+    "correct": 0,
+    "explanation": "İki benzer soru güncel, kişiye özgü değerlendirme ilkesiyle uyarlanmıştır."
+  },
+  {
+    "id": 198,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:14 (uyarlama)",
+    "q": "İnflamatuvar bağırsak hastalığında beslenme durumunun değerlendirilmesinde hangi ölçütler birlikte anlamlıdır?",
+    "options": [
+      "Alım, ağırlık eğilimi, inflamasyon ve malabsorpsiyon riski",
+      "Sadece serum glukozu",
+      "Yalnız besin markası",
+      "Sadece günlük öğün sayısı",
+      "Sadece yaş"
+    ],
+    "correct": 0,
+    "explanation": "İnflamasyon ve emilim bozuklukları beslenme durumunu etkiler."
+  },
+  {
+    "id": 199,
+    "topic": "Çıkmış – diğer konular",
+    "source": "Final 23.01.2024:19 (uyarlama)",
+    "q": "Ülseratif kolitte besin toleransını değerlendirirken hangi genel yaklaşım doğrudur?",
+    "options": [
+      "Semptomları ve bireysel toleransı göz önünde bulundurmak",
+      "Tüm bireylerde tüm süt ürünlerini yasaklamak",
+      "Tüm bireylerde aynı yasak listesini kullanmak",
+      "Semptomları değerlendirmemek",
+      "Yalnızca besinin rengini değerlendirmek"
+    ],
+    "correct": 0,
+    "explanation": "Fotoğraftaki yasak besin sorusu tek tip yasaklar yerine tolerans odaklı hale getirilmiştir."
+  },
+  {
+    "id": 200,
+    "topic": "Çıkmış – diyabet",
+    "source": "Final 23.01.2024:25; II:138 (uyarlama)",
+    "q": "Hızlı etkili bir insülin analoğunun zaman profili için hangi ifade doğrudur?",
+    "options": [
+      "Başlangıcı genellikle kısa, etkisi öğünle ilişkilidir.",
+      "Etkisinin başlaması her zaman 12 saat sürer.",
+      "Her preparatın etki süresi tam olarak aynıdır.",
+      "Uzun etkili bazal insülinle birebir aynı kinetiğe sahiptir.",
+      "Öğün sonrası glisemik yanıtla ilişkisi yoktur."
+    ],
+    "correct": 0,
+    "explanation": "Kesin süre preparata göre değiştiği için fotoğraftaki süre tablosu kavramsal soruya çevrilmiştir."
   }
 ];

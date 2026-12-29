@@ -13,16 +13,16 @@
 <header><div class="mark" aria-hidden="true">B3</div><div><div class="head-label">BESLENME VE DİYETETİK · BES 303</div><strong>Yetişkin Hastalıklarında Beslenme</strong></div></header>
 <main>
 <section id="setup">
-<div class="hero"><div class="eyebrow">DİYABET TBT · 2026–2027</div><h1>Diyabet sınav atölyesi</h1><p class="muted">Diyabetin patofizyolojisi, tanı, akut ve kronik komplikasyonlar, farmakolojik tedavi ve beslenme ilişkisini değerlendirin.</p><div class="stats"><span>100 soru</span><span>5 seçenek</span><span>Açıklamalı sonuç</span></div></div>
+<div class="hero"><div class="eyebrow">DİYABET TBT · 2026–2027</div><h1>Diyabet sınav atölyesi</h1><p class="muted">Diyabetin patofizyolojisi, tıbbi beslenme tedavisi, karbonhidrat sayımı ve klinik vaka bilgilerinizi değerlendirin. Çıkmış ve uyarlanmış final sorularını ayrıca çözün.</p><div class="stats"><span>200 soru</span><span>5 seçenek</span><span>Açıklamalı sonuç</span></div></div>
 <div class="panel"><h2>Yeni sınav oluştur</h2><p class="muted">Her denemede sorular ve seçenekler yeniden karıştırılır.</p>
 <div class="setup-grid">
-<div class="field"><label for="countMode">Soru sayısı</label><select id="countMode"><option value="10">10 soru</option><option value="20" selected>20 soru</option><option value="30">30 soru</option><option value="50">50 soru</option><option value="75">75 soru</option><option value="100">100 soru</option><option value="custom">Özel sayı</option><option value="random">Rastgele sayı (aralık seç)</option></select></div>
-<div class="field" id="customField" hidden><label for="custom">Soru adedi (1–100)</label><input id="custom" type="number" min="1" max="100" value="25"></div>
-<div class="field" id="rangeMin" hidden><label for="minCount">En az soru</label><input id="minCount" type="number" min="1" max="100" value="10"></div>
-<div class="field" id="rangeMax" hidden><label for="maxCount">En çok soru</label><input id="maxCount" type="number" min="1" max="100" value="30"></div>
-<div class="field"><label for="topic">Konu</label><select id="topic"><option value="all">Tüm konular</option></select></div>
+<div class="field"><label for="countMode">Soru sayısı</label><select id="countMode"><option value="10">10 soru</option><option value="20" selected>20 soru</option><option value="30">30 soru</option><option value="50">50 soru</option><option value="75">75 soru</option><option value="100">100 soru</option><option value="150">150 soru</option><option value="200">200 soru</option><option value="all">Seçili havuzun tamamı</option><option value="custom">Özel sayı</option><option value="random">Rastgele sayı (aralık seç)</option></select></div>
+<div class="field" id="customField" hidden><label for="custom">Soru adedi (1–200)</label><input id="custom" type="number" min="1" max="200" value="25"></div>
+<div class="field" id="rangeMin" hidden><label for="minCount">En az soru</label><input id="minCount" type="number" min="1" max="200" value="10"></div>
+<div class="field" id="rangeMax" hidden><label for="maxCount">En çok soru</label><input id="maxCount" type="number" min="1" max="200" value="30"></div>
+<div class="field"><label for="topic">Konu</label><select id="topic"><option value="diabetes">Tüm diyabet konuları (182 soru)</option><option value="all">Tüm soru bankası (200 soru)</option><option value="past">Tüm çıkmış / uyarlanmış sorular (35 soru)</option></select></div>
 </div><div class="buttons"><button id="start" class="btn primary">Sınavı başlat</button><button id="resume" class="btn" hidden>Kaldığım yerden devam et</button></div><p id="setupStatus" class="status" role="status"></p>
-<p class="source">Kaynaklar: diyabet tbt_2026-27_I.pdf ve diyabet tbt_2026-27_II.pdf. Eğitim amaçlıdır; gerçek hasta tedavisi için kullanılmaz.</p></div>
+<p class="source">Kaynaklar: Diyabet TBT I ve II, Diyabette Tıbbi Beslenme Tedavisi, Karbonhidrat Sayımı (2026–2027) ve 23.01.2024 tarihli final fotoğrafları. Çıkmış sorular gerektiğinde düzeltilmiş veya uyarlanmıştır. Eğitim amaçlıdır; gerçek hasta tedavisi veya insülin dozu belirlemek için kullanılmaz.</p></div>
 </section>
 <section id="exam" hidden>
 <div class="quiz-grid">
@@ -31,6 +31,6 @@
 </div></section>
 <section id="results" hidden><div class="panel"><div class="eyebrow">SINAV SONUCU</div><h1 id="resultTitle"></h1><p id="duration" class="muted"></p><div class="summary-grid" id="metrics"></div><h2>Konu performansı</h2><div id="topicsResult"></div><div class="buttons" style="margin-top:24px"><button class="btn primary" id="restart">Yeni sınav</button><button class="btn" id="retry">Yanlış ve boşları tekrar çöz</button><button class="btn" id="print">Yazdır / PDF</button></div></div>
 <div class="panel" style="margin-top:18px"><h2>Cevapların değerlendirilmesi</h2><div class="field"><label for="filterReview">Soruları göster</label><select id="filterReview"><option value="all">Tümü</option><option value="wrong">Yanlış ve boşlar</option><option value="correct">Doğrular</option></select></div><div class="result-list" id="review"></div></div></section>
-</main><footer>2026–2027 · Eğitim amaçlı soru bankası</footer>
+</main><footer>2026–2027 · Güncellenmiş 200 soruluk eğitim bankası</footer>
 <script src="questions.js"></script><script src="app.js"></script>
 </body></html>
